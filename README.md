@@ -1,4 +1,5 @@
-#OLA! ME CHAMO RAFAELLA OLIVEIRA!
-COMUNICAÇÃO COORPORATIVA| RELAÇÕES PÚBLICAS|ESPERIÊNCIA DIGITAL & RELACIONAMENTO HUMANIZADO
+#𝖮𝖫𝖠! 𝖬𝖤 𝖢𝖧𝖠𝖬𝖮 𝖱𝖠𝖥𝖠𝖤𝖫𝖫𝖠 𝖮𝖫𝖨𝖵𝖤𝖨𝖱𝖠! 𝖢𝖮𝖬𝖴𝖭𝖨𝖢𝖠ÇÃ𝖮 𝖢𝖮𝖮𝖱𝖯𝖮𝖱𝖠𝖳𝖨𝖵𝖠| 𝖱𝖤𝖫𝖠ÇÕ𝖤𝖲 𝖯Ú𝖡𝖫𝖨𝖢𝖠𝖲|𝖤𝖲𝖯𝖤𝖱𝖨Ê𝖭𝖢𝖨𝖠 𝖣𝖨𝖦𝖨𝖳𝖠𝖫 & 𝖱𝖤𝖫𝖠𝖢𝖨𝖮𝖭𝖠𝖬𝖤𝖭𝖳𝖮 𝖧𝖴𝖬𝖠𝖭𝖨𝖹𝖠𝖣𝖮
 
-Estou em Transição de carreira para a área de Comunicação Coorporativa, aplicando minha base técnica em Desenvolvimento Front-end e minha formação em Atendimento em farmácia para construir pontes claras entre empresas e pessoas.
+𝖠𝗉𝗋𝖾𝗌𝖾𝗇𝗍𝖺çã𝗈 𝖯𝗋𝗈𝖿𝗂𝗌𝗌𝗂𝗈𝗇𝖺𝗅 𝖾 𝖾𝗌𝗍𝗎𝖽𝗈𝗌 𝖽𝖾 𝖼𝖺𝗌𝗈 𝖾𝗆 𝖢𝗈𝗆𝗎𝗇𝗂𝖼𝖺çã𝗈 𝖨𝗇𝗍𝖾𝗋𝗇𝖺, 𝖤𝗇𝖽𝗈𝗆𝖺𝗋𝗄𝖾𝗍𝗂𝗇𝗀 𝖾 𝖦𝖾𝗌𝗍ã𝗈 𝖽𝖾 𝖱𝖾𝗉𝗎𝗍𝖺çã𝗈.
+
+
